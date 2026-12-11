@@ -1,4 +1,6 @@
 fecha,hora,id_partido,id_local,local,escudo_local,marcador_local,id_visitante,visitante,escudo_visitante,marcador_visitante,ganador,estadio,en_morera,estado
+2026-12-10,20:00,401915249,20705,Sporting San José,https://a.espncdn.com/i/teamlogos/soccer/500/20705.png,0,7239,Cartaginés,https://a.espncdn.com/i/teamlogos/soccer/500/7239.png,0,Empate,Estadio Puente Piedra,no,FT
+2026-12-09,20:00,401915251,2057,Alajuelense,https://a.espncdn.com/i/teamlogos/soccer/500/2057.png,1,858,Saprissa,https://a.espncdn.com/i/teamlogos/soccer/500/858.png,0,Alajuelense,Alejandro Morera Soto,si,FT
 2026-11-28,19:00,401876815,859,AD San Carlos,https://a.espncdn.com/i/teamlogos/soccer/500/859.png,1,2057,Alajuelense,https://a.espncdn.com/i/teamlogos/soccer/500/2057.png,1,Empate,Estadio Carlos Ugalde Álvarez,no,FT
 2026-11-28,19:00,401876814,7239,Cartaginés,https://a.espncdn.com/i/teamlogos/soccer/500/7239.png,2,7234,Pérez Zeledón,https://a.espncdn.com/i/teamlogos/soccer/500/7234.png,0,Cartaginés,"Estadio José Rafael ""Fello"" Meza Ivankovich",no,FT
 2026-11-28,19:00,401876886,858,Saprissa,https://a.espncdn.com/i/teamlogos/soccer/500/858.png,3,131790,Inter de San Carlos,https://a.espncdn.com/i/teamlogos/soccer/500/131790.png,1,Saprissa,Estadio Ricardo Saprissa,no,FT
