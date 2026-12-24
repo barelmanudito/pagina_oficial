@@ -22,7 +22,7 @@ fecha,nombre,tipo,hora,descripcion,estadio,id_partido,id_local,local,escudo_loca
 2026-12-20,cierre del Bar por el día de hoy,evento,,,,,,,,,,,,assets/eventos/foto-335cce4398fc5091.jpg,,,
 2026-12-21,Cerrado,cerrado,,El bar permanece cerrado los lunes.,,,,,,,,,no,assets/cerrado.svg,,,
 2026-12-22,final fútbol femenino,evento,,,,,,,,,,,,assets/eventos/foto-549940f2b6e9b4d8.jpg,,,
-2026-12-23,Alajuelense vs Cartaginés,partido,20:00,Primera División de Costa Rica,Alejandro Morera Soto,401915250,2057,Alajuelense,https://a.espncdn.com/i/teamlogos/soccer/500/2057.png,7239,Cartaginés,https://a.espncdn.com/i/teamlogos/soccer/500/7239.png,si,,Programado,,
+2026-12-23,Alajuelense vs Cartaginés,partido,20:00,Primera División de Costa Rica,Alejandro Morera Soto,401915250,2057,Alajuelense,https://a.espncdn.com/i/teamlogos/soccer/500/2057.png,7239,Cartaginés,https://a.espncdn.com/i/teamlogos/soccer/500/7239.png,si,,Finalizado,1,0
 2026-12-26,Cartaginés vs Alajuelense,partido,20:00,Primera División de Costa Rica,"Estadio José Rafael ""Fello"" Meza Ivankovich",401915248,7239,Cartaginés,https://a.espncdn.com/i/teamlogos/soccer/500/7239.png,2057,Alajuelense,https://a.espncdn.com/i/teamlogos/soccer/500/2057.png,no,,Programado,,
 2026-12-28,Cerrado,cerrado,,El bar permanece cerrado los lunes.,,,,,,,,,no,assets/cerrado.svg,,,
 2027-01-04,Cerrado,cerrado,,El bar permanece cerrado los lunes.,,,,,,,,,no,assets/cerrado.svg,,,
