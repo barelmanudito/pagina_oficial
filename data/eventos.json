@@ -15,6 +15,14 @@
       "descripcion": "",
       "imagen": "assets/eventos/foto-549940f2b6e9b4d8.jpg",
       "tipo": "evento"
+    },
+    {
+      "nombre": "cierre por fin de año",
+      "fecha": "2027-01-02",
+      "hora": "",
+      "descripcion": "Regresamos el Martes 5 de Enero",
+      "imagen": "assets/eventos/foto-5b410520538305b3.jpg",
+      "tipo": "cerrado"
     }
   ]
 }
